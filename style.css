@@ -1,5 +1,5 @@
 
-/* main style sheet for Wake Up! -- Digital Business Card */
+/* main style sheet for Wake Up! -- Virtual business card */
 
 
 /* general styling */
@@ -99,13 +99,8 @@ h1 span {
     color: #9C4949;
 }
 
-.divider-line {
-    width: 100px;
-    margin: 25px 0;
-    border-bottom: 2px solid #9C4949;
-}
-
 .tagline {
+    font-size: 20px;
     margin-bottom: 10px;
     color: #E8E0D8;
     font-size: 24px;
@@ -132,8 +127,7 @@ h1 span {
 
 
 /* button styling */
-.button,
-.inverse-button {
+.button {
     display: inline-block;
     padding: 12px 22px;
     border: 1px solid #9C4949;
@@ -145,16 +139,8 @@ h1 span {
     cursor: pointer;
 }
 
-.inverse-button {
-    background: transparent;
-    color: #D8C8BA;
-}
-
-.button:hover,
-.inverse-button:hover {
-    background: #743737;
-    color: #FFFFFF;
-    opacity: 100%;
+.button:hover {
+    opacity: 70%;
 }
 
 
@@ -273,28 +259,6 @@ h1 span {
     gap: 12px;
 }
 
-.updates-form label {
-    color: #E8E0D8;
-    font-size: 14px;
-}
-
-.updates-form input {
-    width: 100%;
-    padding: 13px;
-    background: #171717;
-    border: 1px solid #554A42;
-    color: #FFFFFF;
-    font-family: Georgia, "Times New Roman", serif;
-    font-size: 15px;
-}
-
-.updates-form input:focus {
-    outline: 2px solid #9C4949;
-}
-
-.updates-form button {
-    width: fit-content;
-}
 
 .form-note {
     margin-top: 5px;
@@ -336,6 +300,12 @@ h1 span {
     font-size: 12px;
 }
 
+/* MS Forms embed */
+.updates-form iframe {
+    width: 100%;
+    max-width: 100%;
+    border: 0;
+}
 
 /* mobile styling */
 @media (max-width: 700px) {
@@ -365,10 +335,6 @@ h1 span {
         font-size: 55px;
     }
 
-    .tagline {
-        font-size: 20px;
-    }
-
     .top-image img {
         height: 280px;
     }
@@ -388,13 +354,6 @@ h1 span {
     /* team section */
     .team-grid {
         grid-template-columns: 1fr;
-    }
-
-    /* MS Forms embed */
-    .updates-form iframe {
-        width: 100%;
-        max-width: 100%;
-        border: 0;
     }
 
 }
