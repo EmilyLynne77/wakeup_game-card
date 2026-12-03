@@ -1,0 +1,400 @@
+
+/* main style sheet for Wake Up! -- Digital Business Card */
+
+
+/* general styling */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background-color: #171717;
+    color: #E8E0D8;
+    font-family: Georgia, "Times New Roman", serif;
+    line-height: 1.65;
+}
+
+a {
+    color: #D8C8BA;
+    text-decoration: none;
+}
+
+a:hover {
+    opacity: 75%;
+}
+
+img {
+    max-width: 100%;
+    display: block;
+}
+
+
+/* header and navigation styling */
+.site-header {
+    background: #111111;
+    border-bottom: 1px solid #554A42;
+}
+
+.header-inner {
+    width: min(1100px, 92%);
+    min-height: 85px;
+    margin: auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 25px;
+}
+
+.logo {
+    color: #E8E0D8;
+    font-size: 22px;
+    font-weight: bold;
+    letter-spacing: 3px;
+}
+
+.main-nav {
+    display: flex;
+    gap: 22px;
+    font-size: 14px;
+}
+
+.main-nav a {
+    color: #B9ADA2;
+}
+
+.main-nav a:hover {
+    color: #FFFFFF;
+}
+
+
+/* welcome section */
+.top {
+    width: min(1100px, 92%);
+    margin: 70px auto;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 50px;
+}
+
+.top-content {
+    padding: 25px 0;
+}
+
+h1 {
+    margin: 20px 0;
+    color: #F2EAE2;
+    font-size: 75px;
+    line-height: 1.1;
+    letter-spacing: 5px;
+}
+
+h1 span {
+    color: #9C4949;
+}
+
+.divider-line {
+    width: 100px;
+    margin: 25px 0;
+    border-bottom: 2px solid #9C4949;
+}
+
+.tagline {
+    margin-bottom: 10px;
+    color: #E8E0D8;
+    font-size: 24px;
+    font-style: italic;
+}
+
+.game-type {
+    margin-bottom: 30px;
+    color: #AFA49A;
+    font-size: 14px;
+}
+
+.top-image {
+    border: 1px solid #554A42;
+    padding: 10px;
+    background: #222222;
+}
+
+.top-image img {
+    width: 100%;
+    height: 400px;
+    object-fit: cover;
+}
+
+
+/* button styling */
+.button,
+.inverse-button {
+    display: inline-block;
+    padding: 12px 22px;
+    border: 1px solid #9C4949;
+    background: #9C4949;
+    color: #FFFFFF;
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 14px;
+    text-align: center;
+    cursor: pointer;
+}
+
+.inverse-button {
+    background: transparent;
+    color: #D8C8BA;
+}
+
+.button:hover,
+.inverse-button:hover {
+    background: #743737;
+    color: #FFFFFF;
+    opacity: 100%;
+}
+
+
+/* general section styling */
+.section {
+    width: min(900px, 92%);
+    margin: 70px auto;
+    padding: 35px;
+    background: #202020;
+    border: 1px solid #443B35;
+}
+
+.section-heading {
+    margin-bottom: 25px;
+}
+
+.section-heading h2 {
+    margin-top: 8px;
+    color: #F2EAE2;
+    font-size: 32px;
+}
+
+.section p {
+    margin-bottom: 15px;
+    color: #C5BBB2;
+}
+
+.section-intro {
+    margin-bottom: 25px;
+}
+
+
+/* game details */
+.game-details {
+    margin-top: 30px;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 15px;
+}
+
+.detail {
+    padding: 15px;
+    background: #171717;
+    border: 1px solid #443B35;
+    text-align: center;
+}
+
+.detail span {
+    color: #A89583;
+    font-size: 12px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.detail p {
+    margin: 8px 0 0;
+    color: #E8E0D8;
+    font-size: 14px;
+}
+
+
+/* trailer styling */
+.trailer {
+    position: relative;
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    overflow: hidden;
+    border: 1px solid #554A42;
+}
+
+.trailer iframe {
+    width: 100%;
+    height: 100%;
+    border: 0;
+}
+
+
+/* team section */
+.team-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 15px;
+    margin-top: 25px;
+}
+
+.team-card {
+    padding: 20px;
+    background: #171717;
+    border: 1px solid #443B35;
+}
+
+.team-card h3 {
+    margin-bottom: 5px;
+    color: #E8E0D8;
+    font-size: 18px;
+}
+
+.team-card p {
+    margin: 0;
+    color: #AFA49A;
+    font-size: 14px;
+}
+
+.team-note {
+    margin-top: 25px;
+    font-size: 13px;
+    font-style: italic;
+}
+
+
+/* email updates form */
+.updates-form {
+    margin-top: 25px;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.updates-form label {
+    color: #E8E0D8;
+    font-size: 14px;
+}
+
+.updates-form input {
+    width: 100%;
+    padding: 13px;
+    background: #171717;
+    border: 1px solid #554A42;
+    color: #FFFFFF;
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 15px;
+}
+
+.updates-form input:focus {
+    outline: 2px solid #9C4949;
+}
+
+.updates-form button {
+    width: fit-content;
+}
+
+.form-note {
+    margin-top: 5px;
+    color: #AFA49A;
+    font-size: 12px;
+}
+
+
+/* project links */
+.project-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin-top: 25px;
+}
+
+
+/* footer styling */
+.footer {
+    padding: 40px 20px;
+    background: #111111;
+    border-top: 1px solid #554A42;
+    text-align: center;
+}
+
+.footer-quote {
+    margin-bottom: 15px;
+    color: #C5BBB2;
+    font-size: 18px;
+    font-style: italic;
+}
+
+.footer p {
+    margin-bottom: 8px;
+}
+
+.copyright {
+    color: #81766D;
+    font-size: 12px;
+}
+
+
+/* mobile styling */
+@media (max-width: 700px) {
+
+    /* header and navigation */
+    .header-inner {
+        padding: 20px 0;
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .main-nav {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+    }
+
+
+    /* welcome section */
+    .top {
+        margin: 40px auto;
+        grid-template-columns: 1fr;
+        gap: 25px;
+    }
+
+    h1 {
+        font-size: 55px;
+    }
+
+    .tagline {
+        font-size: 20px;
+    }
+
+    .top-image img {
+        height: 280px;
+    }
+
+
+    /* general sections */
+    .section {
+        margin: 40px auto;
+        padding: 25px;
+    }
+
+    .section-heading h2 {
+        font-size: 27px;
+    }
+
+
+    /* team section */
+    .team-grid {
+        grid-template-columns: 1fr;
+    }
+
+    /* MS Forms embed */
+    .updates-form iframe {
+        width: 100%;
+        max-width: 100%;
+        border: 0;
+    }
+
+}
